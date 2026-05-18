@@ -1,0 +1,273 @@
+.app-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) 360px;
+  gap: 32px;
+  align-items: stretch;
+  padding: 36px 0 28px;
+}
+
+.eyebrow,
+.section-label {
+  margin: 0 0 10px;
+  color: #0f766e;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.masthead h1 {
+  max-width: 780px;
+  margin: 0;
+  color: #111827;
+  font-size: clamp(2.6rem, 7vw, 5.8rem);
+  line-height: 0.95;
+}
+
+.intro {
+  max-width: 620px;
+  margin-top: 22px;
+  color: #4b5563;
+  font-size: 1.08rem;
+}
+
+.signal-panel {
+  min-height: 300px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 24px;
+  background:
+    linear-gradient(135deg, rgba(20, 184, 166, 0.2), transparent 35%),
+    linear-gradient(45deg, rgba(248, 113, 113, 0.16), transparent 45%),
+    #f8fafc;
+  box-shadow: 0 18px 55px rgba(15, 23, 42, 0.08);
+}
+
+.signal-header,
+.signal-footer,
+.card-footer,
+.list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.signal-header,
+.signal-footer {
+  color: #374151;
+}
+
+.signal-bars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: end;
+  gap: 12px;
+  height: 170px;
+  margin: 22px 0;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.signal-bars span {
+  display: block;
+  min-height: 46px;
+  border-radius: 6px 6px 3px 3px;
+  background: linear-gradient(180deg, #14b8a6, #0f766e);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.metrics article,
+.idea-form,
+.idea-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.metrics article {
+  padding: 18px;
+}
+
+.metrics span,
+.card-footer span,
+.form-status {
+  color: #6b7280;
+}
+
+.metrics strong {
+  display: block;
+  margin-top: 8px;
+  color: #111827;
+  font-size: 2rem;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 380px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.idea-form {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  position: sticky;
+  top: 18px;
+}
+
+h2,
+h3 {
+  margin: 0;
+  color: #111827;
+}
+
+.form-status {
+  margin-top: 8px;
+  font-size: 0.92rem;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  color: #374151;
+  font-weight: 700;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 11px 12px;
+  color: #111827;
+  background: #f9fafb;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #0f766e;
+  outline: 3px solid rgba(20, 184, 166, 0.2);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 11px 14px;
+  color: #ffffff;
+  background: #111827;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+.idea-list {
+  display: grid;
+  gap: 12px;
+}
+
+.list-heading {
+  padding: 8px 2px;
+}
+
+.idea-card {
+  display: grid;
+  gap: 22px;
+  padding: 20px;
+}
+
+.idea-card h3 {
+  margin-top: 12px;
+  font-size: 1.32rem;
+}
+
+.idea-card p {
+  margin: 8px 0 0;
+  color: #4b5563;
+}
+
+.pill {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 5px 10px;
+  color: #7c2d12;
+  background: #ffedd5;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.card-footer {
+  flex-wrap: wrap;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 14px;
+}
+
+.card-footer button {
+  min-width: 92px;
+  background: #0f766e;
+}
+
+@media (max-width: 860px) {
+  .masthead,
+  .workspace,
+  .metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .idea-form {
+    position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .app-shell {
+    width: min(100% - 20px, 1180px);
+    padding-top: 18px;
+  }
+
+  .masthead {
+    padding-top: 18px;
+  }
+
+  .signal-panel {
+    min-height: 240px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
